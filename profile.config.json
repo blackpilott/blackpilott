@@ -1,0 +1,82 @@
+{
+  "$schema": "./profile.schema.json",
+  "profile": {
+    "name": "Rohith Kumar",
+    "username": "blackpilott",
+    "headline": "CSE Student & Developer",
+    "affiliation": "SMVPTC · CSE Diploma (Final Year)",
+    "location": "Puducherry, India",
+    "status": "Learning / Building / Growing",
+    "about": [
+      "Build Python, Java, PHP, and JavaScript web apps with practical backend features.",
+      "Explore AI and RAG tools, networking fundamentals, Linux workflows, and Git.",
+      "Turn coursework and new ideas into tested, useful software projects."
+    ]
+  },
+  "research": {
+    "primary": "AI & Software Development",
+    "direction": "Practical tools and web systems",
+    "themes": "Python / Java / PHP / RAG / Linux",
+    "narrative": "I am interested in building practical web applications, AI and RAG tools, and networking-focused systems. I use Linux and Git to develop reliable projects while continuing to strengthen my Python, Java, C, PHP, and database skills."
+  },
+  "focus": [
+    {
+      "name": "Web Development",
+      "description": "Building responsive websites and web applications with HTML, CSS, JavaScript, PHP, and SQL."
+    },
+    {
+      "name": "AI & RAG Tools",
+      "description": "Creating practical AI workflows and retrieval-augmented tools that work with useful project data."
+    },
+    {
+      "name": "Backend & Databases",
+      "description": "Developing backend features and structured database solutions with Java, Python, PHP, and SQL."
+    },
+    {
+      "name": "Linux & Networking",
+      "description": "Learning Linux administration, Git workflows, networking concepts, and command-line tooling."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Learning Lab", "url": "https://github.com/blackpilott", "homepage": "", "focus": "Projects in progress", "summary": "A growing collection of coursework and personal experiments in web development, Python, Java, databases, and Linux.", "heroLabel": "In Progress"
+    }
+  ],
+  "techStack": [
+    "Python",
+    "Java",
+    "C",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "PHP",
+    "SQL",
+    "Linux",
+    "Git"
+  ],
+  "links": [
+    { "label": "GitHub", "value": "blackpilott", "url": "https://github.com/blackpilott", "logo": "github", "color": "24292F" },
+    {
+      "label": "Email",
+      "value": "rohithkumarh123@gmail.com",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=rohithkumarh123@gmail.com",
+      "logo": "gmail",
+      "color": "EA4335"
+    },
+    {
+      "label": "Instagram",
+      "value": "@roh1th_lost",
+      "url": "https://www.instagram.com/roh1th_lost",
+      "logo": "instagram",
+      "color": "E4405F"
+    }
+  ],
+  "activity": {
+    "enabled": true,
+    "limit": 6
+  },
+  "appearance": {
+    "palette": "signal"
+  },
+  "footer": "Learning constantly, building practical projects, and improving every version."
+}
